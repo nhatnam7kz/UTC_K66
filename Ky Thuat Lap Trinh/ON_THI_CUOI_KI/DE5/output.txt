@@ -1,0 +1,10 @@
+Danh sach cac sach
+Ma Sach: MS01 - Ten Sach: Lap trinh C - Tac Gia: Nguyen Van A - NXB: 2022 - Gia: 50000
+Ma Sach: MS02 - Ten Sach: Cau truc du lieu - Tac Gia: Tran Thi B - NXB: 2023 - Gia: 75000
+Ma Sach: MS03 - Ten Sach: Co so du lieu - Tac Gia: Le Van C - NXB: 2021 - Gia: 60000
+Ket qua tim kiem
+Khong tim thay sach theo thong tin
+Danh sach sach theo thu tu tang dan
+Ma Sach: MS01 - Ten Sach: Lap trinh C - Tac Gia: Nguyen Van A - NXB: 2022 - Gia: 50000
+Ma Sach: MS03 - Ten Sach: Co so du lieu - Tac Gia: Le Van C - NXB: 2021 - Gia: 60000
+Ma Sach: MS02 - Ten Sach: Cau truc du lieu - Tac Gia: Tran Thi B - NXB: 2023 - Gia: 75000

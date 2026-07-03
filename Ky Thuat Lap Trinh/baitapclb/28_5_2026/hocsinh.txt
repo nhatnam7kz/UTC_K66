@@ -1,0 +1,241 @@
+40
+HS001
+Nguyen Van An
+12A1
+8.5
+7.2
+9.0
+HS002
+Tran Thi Binh
+12A1
+9.0
+8.5
+8.2
+HS003
+Le Minh Cuong
+12A2
+7.5
+9.5
+8.5
+HS004
+Pham Ngoc Dung
+12A2
+6.5
+8.0
+9.5
+HS005
+Hoang Tuan Kiet
+12A3
+9.5
+7.5
+9.0
+HS006
+Vu Thi Lan
+12A1
+8.0
+9.0
+7.5
+HS007
+Do Quang Huy
+12A3
+7.0
+6.5
+8.0
+HS008
+Bui Khanh Linh
+12A2
+9.0
+9.0
+9.5
+HS009
+Dang Minh Duc
+12A1
+6.0
+8.5
+7.0
+HS010
+Nguyen Ha My
+12A3
+8.5
+8.0
+9.0
+HS011
+Tran Ngoc Phong
+12A2
+7.8
+6.9
+8.4
+HS012
+Le Tuan Nam
+12A1
+9.2
+8.8
+9.5
+HS013
+Pham Thi Vy
+12A3
+6.0
+7.5
+8.0
+HS014
+Hoang Minh Anh
+12A2
+8.3
+9.1
+7.8
+HS015
+Vu Quang Kiet
+12A1
+7.2
+6.8
+8.5
+HS016
+Do Khanh Linh
+12A3
+9.0
+9.5
+9.2
+HS017
+Bui Van Cuong
+12A2
+5.5
+6.5
+7.0
+HS018
+Dang Ha My
+12A1
+8.7
+8.0
+8.8
+HS019
+Nguyen Ngoc An
+12A3
+7.9
+7.4
+8.1
+HS020
+Tran Minh Dung
+12A2
+6.8
+7.2
+9.0
+HS021
+Le Thi Lan
+12A1
+8.2
+8.5
+7.9
+HS022
+Pham Tuan Huy
+12A3
+9.6
+9.0
+9.4
+HS023
+Hoang Khanh Vy
+12A2
+7.4
+8.3
+8.0
+HS024
+Vu Van Phong
+12A1
+6.5
+7.0
+6.8
+HS025
+Do Thi Binh
+12A3
+8.8
+8.2
+8.7
+HS026
+Bui Minh Duc
+12A2
+7.1
+7.9
+7.5
+HS027
+Dang Ngoc Kiet
+12A1
+9.3
+9.2
+9.8
+HS028
+Nguyen Quang Nam
+12A3
+5.8
+6.2
+7.0
+HS029
+Tran Ha Linh
+12A2
+8.5
+8.7
+9.0
+HS030
+Le Van An
+12A1
+7.6
+7.0
+8.2
+HS031
+Pham Minh My
+12A3
+8.0
+8.3
+8.5
+HS032
+Hoang Thi Dung
+12A2
+6.9
+7.5
+7.2
+HS033
+Vu Tuan Cuong
+12A1
+9.1
+8.4
+8.9
+HS034
+Do Ngoc Phong
+12A3
+7.3
+6.8
+7.5
+HS035
+Bui Quang Kiet
+12A2
+8.4
+9.0
+8.6
+HS036
+Dang Van Nam
+12A1
+6.2
+7.1
+6.5
+HS037
+Nguyen Khanh Lan
+12A3
+9.8
+9.5
+9.7
+HS038
+Tran Thi Vy
+12A2
+7.7
+8.0
+8.3
+HS039
+Le Ngoc Huy
+12A1
+8.1
+7.6
+8.4
+HS040
+Pham Ha Binh
+12A3
+6.7
+7.3
+7.0

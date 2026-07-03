@@ -1,0 +1,9 @@
+STT                      Ho ten     Truong       Diem
+1                  Nguyen Van A          1      90.00
+2                    Tran Thi B          2      80.00
+3                      Le Van C          1      90.00
+4                    Pham Van D          3      75.00
+5                   Hoang Van E          4      60.00
+6                  Nguyen Van F          2      90.00
+Truong 4 co diem thap nhat 60.00
+So diem cao nhat 90.00 co 3 thi sinh dat duoc

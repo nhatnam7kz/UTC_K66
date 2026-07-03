@@ -1,0 +1,13 @@
+6
+Nguyen Van A
+90 1
+Tran Thi B
+80 2
+Le Van C
+90 1
+Pham Van D
+75 3
+Hoang Van E
+60 4
+Nguyen Van F
+90 2

@@ -1,0 +1,25 @@
+8
+Nguyen Van A
+8.5
+A
+Tran Thi B
+9.0
+B
+Le Van C
+7.5
+A
+Pham Thi D
+9.8
+C
+Hoang Van E
+6.5
+B
+Nguyen Thi F
+8.0
+C
+Do Van G
+9.2
+A
+Vo Thi H
+8.8
+B

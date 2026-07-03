@@ -1,0 +1,10 @@
+Bài 1: Ghi danh sách số nguyên vào tập tin văn bản:
+- Viết chương trình nhập N số nguyên từ bàn phím. Ghi các số này vào một file văn bản (numbers.txt), mỗi số trên một dòng.Đọc các số từ tập tin văn bản đã ghi numbers.txt (đã tạo ở bài 1). Tính và in ra tổng của các số đó.
+ Bài 2: Ghi và đọc thông tin Sản phẩm vào tập tin nhị phân:
+- Định nghĩa struct SanPham (mã sản phẩm, tên sản phẩm, giá).
+- Trong main(), nhập thông tin của 2 sản phẩm.
+- Ghi 2 struct SanPham này vào một file nhị phân (products.dat).
+Sau đó, đóng file, mở lại file products.dat ở chế độ đọc nhị phân,
+ đọc lại 2 struct SanPham và in thông tin ra màn hình.
+Baif 2.2 nhập thông tin sản phẩm từ tệp văn bản. In danh sách sảnh phẩm vào tệp (đồng thời in lên màn hình) theo thứ tự giảm dần của giá
+Bài 3: Giả sử có tên matran.txt lưu trữ thông tin ma trận nguyên có cấu trúc như sau: dòng đầu chứa 2 số nguyên là kích thước của ma trận (mxn). Từ dòng thứ 2 trở đi, mỗi dòng gồm n số nguyên chứa 1 hàng của ma trận. Hãy đọc dữ liệu từ ma trận và trung bình công các phần tử lẻ của ma trận.

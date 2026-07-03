@@ -1,0 +1,1 @@
+b1 khi khởi tạo biến đa thức hiệu mới nhớ +1 vd hieu[max+1]

@@ -1,0 +1,4 @@
+Danh sach hang ton kho
+STT                    Ten   So Luong     Gia/sp       Tong
+1                Nuoc suoi          8    5000.00   40000.00
+2                  Banh mi          8    2500.00   20000.00

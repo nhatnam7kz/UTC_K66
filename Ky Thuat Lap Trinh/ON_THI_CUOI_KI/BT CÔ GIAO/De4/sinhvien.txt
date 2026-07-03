@@ -1,0 +1,7 @@
+3
+Nguyen Van An
+7.5 8.0 4.5
+Tran Thi Binh
+3.0 6.5 4.0
+Hoang Nhat Nam
+9.0 8.5 9.5

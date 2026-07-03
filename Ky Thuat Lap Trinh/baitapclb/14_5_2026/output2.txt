@@ -1,0 +1,16 @@
+STT              Ho va ten   Nam sinh     Nam ket nap
+1               Pham Van D       2002            2006
+2               Tran Thi B       2003            2008
+3             Nguyen Van A       2004            2010
+4              Hoang Thi E       2004            2010
+5                 Le Van C       2005            2012
+Tuoi doan 0 co 0 nguoi
+Tuoi doan 1 co 0 nguoi
+Tuoi doan 2 co 0 nguoi
+Tuoi doan 3 co 1 nguoi
+Tuoi doan 4 co 0 nguoi
+Tuoi doan 5 co 2 nguoi
+Tuoi doan 6 co 0 nguoi
+Tuoi doan 7 co 1 nguoi
+Tuoi doan 8 co 0 nguoi
+Tuoi doan 9 co 0 nguoi

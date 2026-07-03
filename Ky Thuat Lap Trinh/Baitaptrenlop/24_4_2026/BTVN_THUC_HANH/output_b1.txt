@@ -1,0 +1,6 @@
+TBC: -1.333333
+Tich cot 1 = -140.000000
+Tich cot 2 = -1512.000000
+Tich cot 3 = -2880.000000
+Tich cot 4 = 0.000000
+Tich cot lon nhat: 4

@@ -1,0 +1,13 @@
+3
+CH01
+Hanoi
+50.5
+2
+CH02
+HCM
+70
+3
+CH03
+Danang
+60
+2
