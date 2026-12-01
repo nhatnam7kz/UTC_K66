@@ -1,0 +1,21 @@
+5
+NV01
+Nguyen Van A
+15000000
+A
+NV02
+Tran Thi B
+12000000
+B
+NV03
+Le Van C
+18000000
+A
+NV04
+Pham Minh D
+10000000
+C
+NV05
+Hoang Thi E
+11000000
+B

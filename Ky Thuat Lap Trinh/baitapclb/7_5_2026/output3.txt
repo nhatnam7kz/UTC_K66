@@ -1,0 +1,3 @@
+Danh sach thi sinh trung tuyen
+Ten: DuongQuangHuy, Toan: 5.00, Ly: 6.00, Hoa: 7.00
+Ten: LaiDuyManh, Toan: 9.60, Ly: 7.00, Hoa: 1.00

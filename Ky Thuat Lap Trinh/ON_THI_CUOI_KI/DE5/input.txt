@@ -1,0 +1,16 @@
+3
+MS01
+Lap trinh C
+Nguyen Van A
+2022
+50000
+MS02
+Cau truc du lieu
+Tran Thi B
+2023
+75000
+MS03
+Co so du lieu
+Le Van C
+2021
+60000

@@ -1,0 +1,6 @@
+Tich cot 1: 585
+Tich cot 2: 1680
+Tich cot 3: 3465
+Tich cot 4: 6144
+Cot co tich nho nhat
+Cot 1: 585

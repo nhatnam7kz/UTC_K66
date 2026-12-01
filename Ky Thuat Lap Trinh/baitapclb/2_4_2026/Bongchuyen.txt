@@ -1,0 +1,17 @@
+5
+Hoang Nhat Nam
+1.75
+56
+Pham Hung Dung
+1.77
+70
+Dinh Duc Vuong
+1.74
+60
+Pham Tuan Kiet
+1.70
+58
+Nguyen Duc Nguyen
+1.58
+40
+

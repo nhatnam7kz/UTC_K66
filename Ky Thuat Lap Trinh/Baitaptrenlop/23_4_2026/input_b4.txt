@@ -1,0 +1,19 @@
+6
+Nguyen A
+8.5
+1
+Tran B
+9.0
+2
+Le C
+9.0
+2
+Pham D
+7.5
+3
+Ho E
+9.0
+2
+Vu F
+6.0
+1

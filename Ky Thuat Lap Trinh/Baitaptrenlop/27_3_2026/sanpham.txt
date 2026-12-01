@@ -1,0 +1,6 @@
+Danh sach san pham
+Ten SP: AoThun
+Gia: 150.00 VND
+So luong: 5
+
+Da luu thong tin san pham.

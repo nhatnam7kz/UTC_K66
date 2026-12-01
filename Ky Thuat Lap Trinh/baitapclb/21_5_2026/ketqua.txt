@@ -1,0 +1,7 @@
+Ma: B - Ten: Xoai - So luong: 60 - Don gia: 2.00
+Ma: C - Ten: Oi - So luong: 60 - Don gia: 2.50
+Ma: A - Ten: Tao - So luong: 40 - Don gia: 3.20
+Ma: X - Ten: Cam - So luong: 40 - Don gia: 3.20
+Ma: Z - Ten: Dua - So luong: 40 - Don gia: 3.20
+Ma: K - Ten: Le - So luong: 10 - Don gia: 6.00
+Ma: M - Ten: Mit - So luong: 10 - Don gia: 5.00

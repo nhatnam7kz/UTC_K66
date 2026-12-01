@@ -1,0 +1,6 @@
+Danh sach hang da sap xep
+STT                    Ten   So Luong     Gia/sp       Tong
+1                Nuoc suoi          8    5000.00   40000.00
+2                  Banh mi          8    2500.00   20000.00
+3                      Keo          3    1000.00    3000.00
+4                 Tra xanh          2    3000.00    6000.00

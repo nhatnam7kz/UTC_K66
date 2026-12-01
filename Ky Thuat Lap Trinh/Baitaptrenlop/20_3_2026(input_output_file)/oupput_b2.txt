@@ -1,0 +1,9 @@
+Ma sp: SP02
+Ten: Chuot
+Gia tien: 150000.000000
+Ma sp: SP01
+Ten: Ban phim
+Gia tien: 250000.000000
+Ma sp: SP03
+Ten: Man hinh
+Gia tien: 300000.000000

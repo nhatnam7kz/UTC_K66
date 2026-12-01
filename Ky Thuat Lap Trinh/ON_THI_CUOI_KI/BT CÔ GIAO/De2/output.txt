@@ -1,0 +1,13 @@
+STT               BKS         TT        CTY
+1               12345    1500.50          A
+2               23456    1200.00          B
+3               34569    1800.20          C
+4               45678    1100.50          A
+5               56781    1400.80          D
+6               67890    1000.00          B
+Danh sach 3 oto co khoi luong nho nhat
+STT               BKS         TT        CTY
+1               67890    1000.00          B
+2               45678    1100.50          A
+3               23456    1200.00          B
+Co 5 BKS chia het cho 3

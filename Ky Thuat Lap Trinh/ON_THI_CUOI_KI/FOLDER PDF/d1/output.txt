@@ -1,0 +1,19 @@
+Danh sach thi sinh
+STT                                Ho Ten         So Diem          Don Vi
+1                            Nguyen Van A            8.50               A
+2                              Tran Thi B            9.00               B
+3                                Le Van C            7.50               A
+4                              Pham Thi D            9.80               C
+5                             Hoang Van E            6.50               B
+6                            Nguyen Thi F            8.00               C
+7                                Do Van G            9.20               A
+8                                Vo Thi H            8.80               B
+Diem dv A: 25.20
+Diem dv B: 24.30
+Diem dv C: 17.80
+Don vi A co diem cao nhat 25.200000
+Danh sach 3 thi sinh co diem cao nhat
+STT                                Ho Ten         So Diem          Don Vi
+1                              Pham Thi D            9.80               C
+2                                Do Van G            9.20               A
+3                              Tran Thi B            9.00               B
