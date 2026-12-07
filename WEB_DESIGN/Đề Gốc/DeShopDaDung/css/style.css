@@ -1,0 +1,85 @@
+/* CSS Document - ban trong, da xoa phan bai lam cua sinh vien truoc */
+/* start reset - Meyer-style */
+* { margin: 0; padding: 0; }
+html, body, div, span, h1, h2, h3, h4, h5, h6, p, a, ul, li, form, input { margin: 0; padding: 0; }
+ul { list-style: none; }
+img { max-width: 100%; }
+.clear { clear: both; }
+/* end reset */
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: url(../images/body_bg3.jpg);
+}
+.wrap {
+  width: 78%;
+  margin: 0 auto;
+  padding: 0 1%;
+  background: #FFF;
+}
+
+/*** begin header ***/
+
+/*** end header ***/
+
+.section { clear: both; overflow: auto; }
+.leftcontent {
+  width: 70%;
+  box-sizing: border-box;
+  padding: 1.5%;
+  overflow: auto;
+  float: left;
+}
+
+/*** begin leftcontent ***/
+
+/*** end leftcontent ***/
+
+/*** begin rightslidebar ***/
+.rightslidebar { width: 30%; padding: 1.5%; float: left; box-sizing: border-box; }
+.rightslidebar h2 { font-size: 1.2em; margin-bottom: 10px; }
+.rightslidebar li a {
+  font-size: 0.8125em;
+  color: #666;
+  text-decoration: none;
+  display: block;
+  padding: 8px 0 8px 20px;
+  border-bottom: 1px dashed #CCC;
+  background: url(../images/drop_arrow.png) no-repeat 5px 11px;
+}
+.rightslidebar li a:hover {
+  background: url(../images/drop_arrow-hover.png) no-repeat 5px 11px;
+  color: #602D8D;
+}
+.community-poll { padding-top: 5%; }
+.community-poll p { color: #C94848; font-size: 0.8em; }
+.poll li { padding: 3px 0 9px; }
+.poll input.radio { float: left; margin: 2px 0 0 0; }
+.poll label { font-size: 0.8125em; color: #666; display: block; margin-left: 20px; }
+/*** end rightslidebar ***/
+
+/*** Footer ***/
+.wrapper { width: 78%; margin: 0 auto; }
+.footer {
+  background: #414045;
+  overflow: auto;
+  clear: both;
+}
+.col_1_of_4 {
+  float: left;
+  margin: 0 0 1% 1.6%;
+  border-right: 2px groove #555;
+}
+.col_1_of_4:first-child { margin-left: 0; }
+.col_1_of_4:last-child { border: none; }
+.span_1_of_4 { width: 20.5%; padding: 1.5%; }
+.footer h4 {
+  color: #ccc;
+  font-size: 1.2em;
+  text-transform: uppercase;
+  border-bottom: 1px solid #474747;
+  padding-bottom: 8px;
+}
+.footer li a { font-size: 0.8125em; color: #979797; text-decoration: none; }
+.footer li a:hover { color: #BBB7B7; }
+.footer li span { font-size: 1.2em; color: #979797; }

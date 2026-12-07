@@ -1,0 +1,41 @@
+* {
+    padding: 0;
+    margin: 0;
+    margin: 0 auto;
+}
+
+body {
+    background-color: #EEE;
+    font-family: Arial, sans-serif;
+    padding-top: 50px;
+    display: flex;
+
+}
+
+.my-list {
+    width: 280px;
+    background-color: rgba(255, 230, 7, 0.932);
+    padding: 40px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.15);
+    transform: rotate(-2deg);
+    
+}
+
+.my-list li {
+    line-height: 20px;
+}
+
+.my-list li:first-child {
+    padding-top: 15px;
+}
+
+.my-list h1 {
+    font-size: 34px;
+    text-align: center;
+}
+
+.my-list p {
+    text-align: center;
+    color: #666;
+}
+

@@ -1,0 +1,59 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+        <form>
+            <label for="username">Ho va ten</label>
+            <input type="text" id = "username" name="username" placeholder="Nguyen Van A">
+            <br>
+
+            <label for="email">Email</label>
+            <input type="text" id = "email" name="email" placeholder="nguyenvanA@abc.efg">
+            <br>
+
+            <label>Gioi tinh</label>
+            <input type="radio" name = "gender" value="male"> Nam
+            <input type="radio" name = "gender" value="female"> Nu
+            <br>
+
+            <label for = "phone">So dien thoai</label>
+            <input type = "text" id = "phone" name = "phone" placeholder="0123456789">
+            <br>
+
+            <label for = "date">Ngay sinh</label>
+            <input type = "text" id = "date" name = "date" placeholder="DD/MM/YYYY  ">
+            <br>
+
+            <label for = "hobby">So thich</label>
+            <div id = "hobby">
+                <input type="checkbox" name = "hobby" value="game">Choi game
+                <input type="checkbox" name="hobby" value="book"> Doc sach
+            </div>
+
+            <select name="drink" id="drink">
+          <option value="">--Chon do uong--</option>
+          <option value="sua-da">Ca Phe Sua Da</option>
+          <option value="latte">Latte Art</option>
+          <option value="espresso">Espresso</option>
+          <option value="cappuccino">Cappuccino</option>
+        </select> <br>
+
+            <label for ="rating">Danh gia</label>
+            <input type = "text" id = "rating" name = "rating" placeholder="1-5">
+            <br>
+
+            <label for="comment">Comment</label>
+            <br>
+            <textarea id = "comment" name = "comment" rows="5" cols="30"></textarea>
+            <br>
+            
+            <input type="button" name ="btn" value="Submit">
+        </form>
+
+        <script src = "form.js"></script>
+    </body>
+    </html>

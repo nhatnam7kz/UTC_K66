@@ -1,0 +1,56 @@
+Create file: "ancient-architecture.css" 
+You are NOT allowed to change the HTML file.
+Font Family: Roboto, sans-serif; 'Indie Flower', cursive; EucrosiaUPC sans-serif;
+Constrains
+Body
+Font Family: Roboto, sans-serif;
+Background: #e2d7aa;
+Text Color: #000000
+Text size: 16px
+Width: 1180px;
+Center the container
+Image
+Width: 1100px;
+Height: 450px;
+Image-container
+Width: 1600px;
+Height: 450px;
+Margin at Top: 65px;
+<h1>
+Text size: 60px;
+Center the text
+Margin at the top: 65px;
+Font Family: ‘Indie Flower’, cursive;
+Navigation
+Margin: 30px;
+Hyperlinks
+Text size: 28px;
+Text-color: #000000;
+Hyperlink
+Text-color: #0a2d4a;
+Font Weight: Bold;
+Image in Article
+Width: 350px;
+Height: 200px;
+Margin Bottom: 20px;
+First Letter in paragraph
+font-family: EucrosiaUPC, sans-serif;
+Text size: 40px;
+Hyperlink in span
+Background: url(images/bg2.jpg)
+Text color: #ffffff;
+Padding: 10px;
+Margin-top: 10px;
+Footer
+Margin: 0px;
+Padding: 10px 0 10px 0;
+Center the text
+Hints
+To style the comments box use:
+	article p:last-of-type span:first-of-type a::before { 
+    content: url("images/comment.png");
+    position: relative;
+    right: 5px;
+    top: 7px;
+    padding: 10px;
+    }

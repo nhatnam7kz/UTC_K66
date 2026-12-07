@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css?family=Indie+Flower');
+@import url('https://fonts.googleapis.com/css?family=Roboto');
+* {
+  padding: 0;
+  margin: 0;
+}
+
+
+body {
+  font-family: "Roboto",sans-serif;
+  background-color: #e2d7aa;
+  color: black;
+  font-size: 16px;
+  width: 1180px;
+  margin: 0 auto;
+}
+
+/* xóa quy tắc img chung ở trên, thay bằng */
+.img-container img {
+  width: 1100px;
+  height: 450px;
+  display: block;
+  margin: 0 auto;
+}
+
+.img-container {
+  width: 1180px;
+  height: 450px;
+  margin-top: 65px;
+}
+
+h1 {
+  font-size: 60px;
+  text-align: center;
+  margin-top: 65px;
+  font-family: "Indie Flower", cursive;
+}
+
+nav {
+  margin: 30px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  justify-content: center;
+  gap: 30px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  font-size: 28px;
+  color: black;
+}
+
+nav ul li:first-child a, nav ul li:last-child a {
+  color: #0a2d4a;
+  font-weight: bold;
+}
+
+article img {
+  width: 350px;
+  height: 200px;
+  margin-bottom: 20px;
+}
+
+article img + p::first-letter {
+  font-family: "EucrosiaUPC",sans-serif;
+  font-size: 40px;
+  text-transform: uppercase;
+}
+
+article img + p {
+  text-align: justify;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  margin-top: 40px;
+  column-gap: 20px;
+}
+
+h2, h3 {
+  text-align: center; 
+}
+
+h3 a {
+  text-decoration: none;
+}

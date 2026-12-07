@@ -1,0 +1,21 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    background-color: #CCCCCC;
+}
+
+h1 {
+    font-size: 28px;
+}
+
+.p1 {
+    font-style: italic;
+}
+
+.p2 {
+    font-size: 24px;
+}
+
+section {
+    margin-left: 20px;
+}
